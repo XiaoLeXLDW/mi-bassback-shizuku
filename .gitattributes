@@ -1,0 +1,7 @@
+* text=auto
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+branding/** -text
+app/src/main/res/**/ic_launcher* -text
+*.png binary
+*.jar binary

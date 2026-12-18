@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "app_id": "bassback",
+  "app_name": "低音回来",
+  "canvas_px": 432,
+  "scale": 0.10301603018585738,
+  "dx": -6,
+  "dy": -7,
+  "source_crop": [
+    57,
+    22,
+    1982,
+    2004
+  ],
+  "sprite_origin": [
+    111,
+    107
+  ],
+  "sprite_size": [
+    198,
+    204
+  ],
+  "source_sha256": "bea29fdb90a3db9066543d38c89807184081602af3c8119a5b7573f6a29a9407",
+  "badge_bbox": [
+    241,
+    239,
+    313,
+    318
+  ],
+  "area_dp2": 1525.7,
+  "center_dp": [
+    52.593,
+    52.592
+  ],
+  "monochrome_sha256": "d86209a1ada463dadd0c4f881594db6c82b3f0f44c5e69d3f32b9a558e370d2c",
+  "preview_sha256": "467e4dc7fb3695aeffa86ee598c8b25525ebe93f6698927563ad5c82c97fb53a"
+}

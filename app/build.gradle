@@ -1,0 +1,113 @@
+plugins {
+    id "com.android.application"
+}
+
+def signingNames = ["BASSBACK_KEYSTORE", "BASSBACK_STORE_PASSWORD", "BASSBACK_KEY_ALIAS", "BASSBACK_KEY_PASSWORD"]
+def releaseKeys = signingNames.collectEntries { name -> [(name): System.getenv(name)] }
+def signRelease = releaseKeys.values().every { it != null && !it.trim().isEmpty() }
+if (!signRelease && releaseKeys.values().any { it != null }) {
+    throw new GradleException("Supply all four BASSBACK signing variables or unset all four.")
+}
+
+android {
+    namespace "moe.xldw.bassback"
+    compileSdk 35
+    buildToolsVersion "35.0.0"
+
+    defaultConfig {
+        applicationId "moe.xldw.bassback"
+        minSdk 29
+        targetSdk 35
+        versionCode 2
+        versionName "1.0.0"
+    }
+
+    signingConfigs {
+        if (signRelease) {
+            release {
+                storeFile rootProject.file(releaseKeys.BASSBACK_KEYSTORE)
+                storePassword releaseKeys.BASSBACK_STORE_PASSWORD
+                keyAlias releaseKeys.BASSBACK_KEY_ALIAS
+                keyPassword releaseKeys.BASSBACK_KEY_PASSWORD
+                enableV2Signing = true
+                enableV3Signing = true
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            debuggable false
+            minifyEnabled false
+            if (signRelease) signingConfig signingConfigs.release
+        }
+    }
+
+    buildFeatures {
+        aidl true
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions.unitTests.returnDefaultValues = true
+    bundle.language.enableSplit = false
+    lint {
+        abortOnError true
+        xmlReport true
+        textReport true
+    }
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir("generated/notices"))
+}
+
+def copyNotices = tasks.register("copyNotices", Sync) {
+    into layout.buildDirectory.dir("generated/notices/licenses")
+    from rootProject.file("licenses")
+    from rootProject.file("LICENSE")
+    from rootProject.file("THIRD_PARTY_NOTICES.md")
+}
+tasks.named("preBuild").configure { dependsOn copyNotices }
+
+configurations {
+    stellarHarnessTest
+}
+
+dependencies {
+    implementation "dev.rikka.shizuku:api:13.1.5"
+    implementation "dev.rikka.shizuku:provider:13.1.5"
+    // Match the annotations referenced by the cached Shizuku classes.
+    compileOnly "androidx.annotation:annotation:1.3.0"
+    testImplementation "junit:junit:4.13.2"
+    stellarHarnessTest "junit:junit:4.13.2"
+}
+
+// Substitute the Android/manager transports and audio hardware. Compile the
+// actual sessions, service entry point and stopper outside the APK source sets.
+def compileHarness = tasks.register("compileStellarLifecycleHarness", JavaCompile) {
+    source rootProject.fileTree("scripts/stellar-harness") { include "**/*.java" }
+    source file("src/main/java/moe/xldw/bassback/stellar/NativeStellarUserService.java")
+    source file("src/main/java/moe/xldw/bassback/stellar/NativeUserServiceArgs.java")
+    source file("src/main/java/moe/xldw/bassback/UserServiceStopper.java")
+    source file("src/main/java/moe/xldw/bassback/BassBackUserService.java")
+    source file("src/main/java/moe/xldw/bassback/ServiceIdentity.java")
+    source file("src/main/java/moe/xldw/bassback/Settings.java")
+    classpath = configurations.stellarHarnessTest
+    destinationDirectory = layout.buildDirectory.dir("classes/stellarLifecycleHarness")
+    options.release = 17
+    options.encoding = "UTF-8"
+}
+def lifecycleTests = tasks.register("testStellarLifecycle", Test) {
+    dependsOn compileHarness
+    testClassesDirs = files(compileHarness.flatMap { it.destinationDirectory })
+    classpath = files(testClassesDirs) + configurations.stellarHarnessTest
+    useJUnit()
+}
+tasks.configureEach {
+    if (name == "testDebugUnitTest" || name == "testReleaseUnitTest") {
+        dependsOn lifecycleTests
+        inputs.files(fileTree("src/main/res") { include "values*/strings.xml" })
+    }
+}

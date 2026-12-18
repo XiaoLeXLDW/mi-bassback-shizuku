@@ -1,0 +1,12 @@
+<resources>
+    <color name="page">#0E161C</color>
+    <color name="surface">#18242C</color>
+    <color name="well">#202F39</color>
+    <color name="divider">#30434F</color>
+    <color name="ink">#EEF6FA</color>
+    <color name="muted">#AFC3CF</color>
+    <color name="teal">#51E1EA</color>
+    <color name="error">#FFAE97</color>
+    <color name="hero_top">#233947</color>
+    <color name="hero_bottom">#17242E</color>
+</resources>

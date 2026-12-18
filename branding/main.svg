@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2048" height="2048" viewBox="0 0 400 400" fill="none"
+     stroke-linejoin="round" stroke-linecap="round">
+  <title>低音回来 · BassBack · 琥珀金低音单元与双重声波</title>
+  <defs>
+    <linearGradient id="deck" x1="84" y1="109" x2="307" y2="63" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4F6E9"/><stop offset=".22" stop-color="#81B9C9"/>
+      <stop offset=".62" stop-color="#6793AD"/><stop offset="1" stop-color="#3F657F"/>
+    </linearGradient>
+    <linearGradient id="side" gradientTransform="translate(25 23) scale(0.9)" x1="256" y1="91" x2="349" y2="304" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#456A87"/><stop offset=".32" stop-color="#294860"/>
+      <stop offset=".78" stop-color="#23364C"/><stop offset="1" stop-color="#182639"/>
+    </linearGradient>
+    <linearGradient id="steel" gradientTransform="translate(25 23) scale(0.9)" x1="66" y1="122" x2="246" y2="354" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DA1B1"/><stop offset=".23" stop-color="#506C84"/>
+      <stop offset=".54" stop-color="#324962"/><stop offset=".83" stop-color="#26354A"/>
+      <stop offset="1" stop-color="#1C293D"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".2" y1="0" x2=".76" y2="1">
+      <stop stop-color="#0E1828"/><stop offset=".56" stop-color="#142033"/>
+      <stop offset=".84" stop-color="#46526A"/><stop offset="1" stop-color="#74889B"/>
+    </linearGradient>
+    <linearGradient id="surround" x1="-60" y1="-76" x2="46" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0A8"/><stop offset=".23" stop-color="#FFD167"/>
+      <stop offset=".54" stop-color="#FFAA3E"/><stop offset=".86" stop-color="#F08B29"/>
+      <stop offset="1" stop-color="#C56A36"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="-30" y1="-67" x2="33" y2="65" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9E4328"/><stop offset=".22" stop-color="#D66B23"/>
+      <stop offset=".48" stop-color="#FFA72E"/><stop offset=".76" stop-color="#FFD146"/>
+      <stop offset="1" stop-color="#FFF0A8"/>
+    </linearGradient>
+    <linearGradient id="dome" x1="-18" y1="-32" x2="23" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#84B0BF"/><stop offset=".24" stop-color="#456680"/>
+      <stop offset=".59" stop-color="#253B57"/><stop offset="1" stop-color="#111C31"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1=".11" y1=".13" x2=".79" y2=".82">
+      <stop stop-color="#AEFFF3"/><stop offset=".36" stop-color="#45EEFD"/>
+      <stop offset=".7" stop-color="#12C8E5"/><stop offset="1" stop-color="#08949A"/>
+    </linearGradient>
+    <path id="shell" d="M79.9 133.7 134.8 103.1Q144.7 97.7 160 94.1L277 67.1Q303.1 60.8 310.3 86.9L358.9 266.9
+      Q364.3 289.4 344.5 300.2L286.9 329Q282.4 331.7 276.1 333.5L151 363.2Q124 369.5 117.7 341.6L68.2 169.7Q61 144.5 79.9 133.7Z"/>
+    <path id="front" d="M90.7 130.1 214 100.4Q239.2 94.1 245.5 119.3L295 302Q301.3 327.2 276.1 333.5L151 363.2
+      Q124 369.5 117.7 341.6L68.2 169.7Q60.1 137.3 90.7 130.1Z"/>
+    <path id="outer" d="M34.3 108.5C35.2 68 64 30.2 108.1 27.5C122.5 26.6 126.1 44.6 112.6 49.1
+      C80.2 59 63.1 79.7 55.9 112.1C53.2 125.6 33.4 122.9 34.3 108.5Z"/>
+    <path id="inner" d="M69.4 97.7C73.9 77.9 92.8 61.7 114.4 61.7C127.9 61.7 130.6 78.8 118.9 82.4
+      Q100 88.7 90.1 104.9C83.8 115.7 66.7 111.2 69.4 97.7Z"/>
+    <clipPath id="shell-cut"><use xlink:href="#shell"/></clipPath>
+    <clipPath id="front-cut"><use xlink:href="#front"/></clipPath>
+    <clipPath id="cone-cut"><circle r="70"/></clipPath>
+    <g id="bolt">
+      <circle cy="1.8" r="7.2" fill="#85A2AC"/>
+      <circle r="7.4" fill="#152231"/>
+      <circle cy="-.4" r="4.6" fill="#516C7B"/>
+      <path d="M-3.6-1.4Q-2-4 .8-3.9" stroke="#C7E7E4" stroke-width="1.8"/>
+      <path d="M-1.5 1.3 1.6-1.5" stroke="#1A3446" stroke-width="2.3"/>
+    </g>
+    <g id="vent">
+      <path d="M1 2V53" stroke="#4C6E80" stroke-width="8"/>
+      <path d="M0 0V51" stroke="#122335" stroke-width="8.2"/>
+      <path d="M-1 4V43" stroke="#0D192A" stroke-width="3.6"/>
+      <path d="M.3 56 2.7 55" stroke="#78ADBD" stroke-width="1.8"/>
+    </g>
+  </defs>
+
+  <!-- A shared die cut under the cabinet and both pressure waves. -->
+  <g fill="#FFFEF9" stroke="#FFFEF9" stroke-width="31">
+    <use xlink:href="#shell"/><use xlink:href="#front"/>
+    <path d="M43 113 75 95 119 70 135 76Q132 85 143 82.4L154 99 69 148 56 138Q62 127 52 130Z" stroke="none"/>
+    <g stroke-width="23"><use xlink:href="#outer"/><use xlink:href="#inner"/></g>
+  </g>
+
+  <!-- The rolled top edge picks up the cyan pulse. The return is cut from darker steel. -->
+  <use xlink:href="#shell" fill="url(#side)"/>
+  <g clip-path="url(#shell-cut)">
+    <g transform="translate(25 23) scale(0.9)">
+      <path d="M240 97 308 57 321 80 265 187 247 164Z" fill="#456B85"/>
+      <path d="M277 146 322 81 325 94 280 163Z" fill="#5E879B" opacity=".5"/>
+      <path d="M303 64Q309 66 313 83L365 274Q370 294 353 303L292 336 286 348
+        368 318 385 280 323 56Z" fill="#15243A"/>
+      <path d="M307 65 314 78 326 127 320 113 306 78Q302 69 296 69Z" fill="#81B5C7"/>
+      <path d="M228 94 246 90Q253 91 256 104L309 302Q313 318 306 329L286 339Z" fill="#172639"/>
+      <path d="M246 102 301 297Q308 318 301 327L295 336 298 311 240 104Z" fill="#52667A"/>
+      <path d="M251 109 264 157M266 164 268 171" stroke="#85BEC9" stroke-width="2.5"/>
+      <path d="M333 166 346 216M348 224 350 231" stroke="#47667B" stroke-width="2.6"/>
+      <path d="M288 296 362 258 366 277Q369 291 354 299L302 327Z" fill="#1A293D"/>
+      <path d="M311 306 348 287Q354 284 353 278" stroke="#425974" stroke-width="3.2"/>
+      <g transform="matrix(1 -.53 .25 .94 278 133)">
+        <use xlink:href="#vent"/><use xlink:href="#vent" x="15"/><use xlink:href="#vent" x="30"/>
+      </g>
+
+      <path d="M41 130 121 77 303 34 315 61 240 101 193 121Z" fill="url(#deck)"/>
+      <path d="M49 127 135 75 209 60 126 106Z" fill="#A5DBDF"/>
+      <path d="M128 106 211 62 241 56 165 99Z" fill="#90C0CD"/>
+      <path d="M178 95 249 55 260 53 191 93Z" fill="#9DCCCF"/>
+      <path d="M123 92Q134 86 146 83L279 52Q297 47 306 57L271 57 150 87Z" fill="#B8E5E1"/>
+      <path d="M207 90 277 52Q299 45 310 60L237 98Z" fill="#547D99"/>
+      <path d="M224 87 283 54Q297 51 304 58L282 59Z" fill="#7FA9B8"/>
+      <path d="M241 101 301 68Q310 63 314 69L310 58 250 88 231 95Z" fill="#254359"/>
+      <path d="M246 93 284 73M291 69 297 66" stroke="#9ACBCE" stroke-width="2.8"/>
+      <path d="M113 100 130 91Q137 87 146 86L191 75M201 72.5 214 69.5"
+            stroke="#E0FFF4" stroke-width="3.1"/>
+    </g>
+  </g>
+  <use xlink:href="#shell" stroke="#141F2D" stroke-width="7.4"/>
+
+  <!-- Chamfered baffle with cold light above and a warm reflection beneath the driver. -->
+  <use xlink:href="#front" fill="url(#steel)"/>
+  <g clip-path="url(#front-cut)">
+    <g transform="translate(25 23) scale(0.9)">
+      <path d="M44 172Q34 132 65 116L224 77 249 105Q238 89 215 94L80 126Q51 132 56 157L76 245Z"
+            fill="#91C1CD"/>
+      <path d="M48 158Q43 129 73 121L205 90 177 102 82 125Q57 130 54 148Z" fill="#BBF3E9"/>
+      <path d="M52 174 78 189 118 330 115 357 105 345Z" fill="#44667D"/>
+      <path d="M54 173 103 337 108 335 79 221Z" fill="#7598A8"/>
+      <path d="M238 99 293 303Q300 331 277 337L144 369Q117 374 107 353L99 367
+        125 390 298 348 312 320 253 111Z" fill="#101A2D"/>
+      <path d="M237 108 255 188 262 197 243 117Z" fill="#628093"/>
+      <path d="M108 340Q115 368 140 363L276 331Q288 328 292 315Q295 332 278 337
+        L140 370Q112 375 108 340Z" fill="#43556A"/>
+      <path d="M122 362Q128 366 140 364L170 357M177 355 185 353" stroke="#B3B8AD" stroke-width="2.6"/>
+    </g>
+  </g>
+  <use xlink:href="#front" stroke="#141F2D" stroke-width="6.8"/>
+  <g transform="translate(25 23) scale(0.9)">
+    <path d="M54 151Q53 135 73 129L101 122.4M108 120.7 114 119.3"
+          stroke="#E1FFF2" stroke-width="4"/>
+    <path d="M57 166 67 202M69 209 71 216" stroke="#A8E8E7" stroke-width="3.1"/>
+    <path d="M194 97 211 93Q227 89 234 103" stroke="#B4D4D7" stroke-width="3"/>
+
+    <!-- The port, fasteners and driver all share the same baffle projection. -->
+    <g transform="matrix(.897 -.214 .25 .97 165 207)">
+      <use xlink:href="#bolt" x="-85" y="-83"/><use xlink:href="#bolt" x="86" y="-83"/>
+      <use xlink:href="#bolt" x="-84" y="125"/><use xlink:href="#bolt" x="86" y="125"/>
+      <rect x="-64" y="114" width="130" height="25" rx="12.5" fill="#54677C"/>
+      <rect x="-64" y="111" width="130" height="25" rx="12.5" fill="#101827" stroke="#15202E" stroke-width="3"/>
+      <path d="M-58 125Q-58 117-50 117H52Q59 117 60 125H53Q52 122 47 122H-48Q-52 122-53 125Z" fill="#263A50"/>
+      <path d="M-56 129Q-54 132-49 132H29" stroke="#426074" stroke-width="2.7"/>
+      <path d="M-45 125H-7" stroke="#0C727F" stroke-width="8.5"/>
+      <path d="M-45 124H-7" stroke="#30F1ED" stroke-width="5.8"/>
+      <path d="M-43 123H-26" stroke="#CEFFF3" stroke-width="2.2"/>
+
+      <!-- A recessed mounting flange and a thick, rolled amber suspension. -->
+      <g id="woofer">
+        <circle cy="1.8" r="101" fill="url(#rim)"/>
+        <circle r="98" fill="#20283B" stroke="#111A29" stroke-width="6"/>
+        <path d="M-95 8A95.5 95.5 0 0 1-19-93.6" stroke="#6294A5" stroke-width="3.3"/>
+        <path d="M-59 77A97 97 0 0 0 72 65" stroke="#937052" stroke-width="3.4"/>
+        <circle r="92" fill="url(#surround)" stroke="#402D2E" stroke-width="3.9"/>
+        <path d="M-89-14A90 90 0 0 1 48-76Q-3-94-44-63Q-72-43-79-21Z" fill="#FFE990"/>
+        <path d="M-85-29A90 90 0 0 1 8-89Q-9-85-21-81Q-64-70-85-29Z" fill="#FFFACE"/>
+        <path d="M-88 19C-79 51-49 78-8 80C40 82 83 45 86-8L87-22
+          A90 90 0 0 1-88 19Z" fill="#BF5725"/>
+        <path d="M-78 44A90 90 0 0 0 86 26Q80 52 59 70Q24 96-15 90Q-56 83-78 44Z" fill="#8A442D"/>
+        <path d="M-82-24A85 85 0 0 1-56-64L-49-59Q-73-39-78-9L-77 11-84 15Q-87-4-82-24Z" fill="#FFF4AA"/>
+        <path d="M44-73Q66-63 79-36L79-25 74-30Q63-54 42-64Z" fill="#FFD66D"/>
+        <path d="M-75-9A76 76 0 0 1 67-36Q46-62 24-65L-12-68Q-48-65-75-9Z" fill="#E99026"/>
+        <path d="M-78 39A87 87 0 0 1-86 10M-84-23A87 87 0 0 1-43-76M-35-80-26-83"
+              stroke="#FFFEDE" stroke-width="4.3"/>
+        <path d="M23-84Q38-80 48-72" stroke="#FFE896" stroke-width="3.5"/>
+        <path d="M72 44A84 84 0 0 1 19 82M11 83 4 84" stroke="#FFBE4E" stroke-width="3.2"/>
+        <path d="M-53 55A76 76 0 0 0 75 10" stroke="#FFE280" stroke-width="4.6"/>
+        <circle r="71" fill="url(#cone)"/>
+
+        <!-- Inside the cone the light reverses. The throat recedes behind the cap. -->
+        <g clip-path="url(#cone-cut)">
+          <path d="M-74 0-59-49-28-70 11 3-74 18Z" fill="#EC8224"/>
+          <path d="M-64-37-44-57 10 3Z" fill="#FFAA31"/>
+          <path d="M-73-1 9 2-49 55-75 49Z" fill="#FFBE39"/>
+          <path d="M-65 23 9 2-33 68-56 53Z" fill="#FFD55C"/>
+          <path d="M-28-70 17-72 9 3Z" fill="#AD4823"/>
+          <path d="M9 3 53-60 78-35 79-18Z" fill="#E67A1D"/>
+          <path d="M8 3 72-17 75 26Z" fill="#FFB222"/>
+          <path d="M8 3 71 23 46 62Z" fill="#FFE374"/>
+          <path d="M9 2 43 56 31 68 13 72Z" fill="#FFF1A1"/>
+          <path d="M-66-25C-53-62-12-82 28-66Q56-54 67-27
+            C35-65-29-68-66-25Z" fill="#853626"/>
+          <path d="M-68-17C-53-53-16-69 14-62Q37-57 47-43
+            C5-63-39-43-54-11Z" fill="#AB4722" opacity=".69"/>
+          <path d="M-29 63A69 69 0 0 0 65 22Q55 42 32 53Q7 65-29 63Z" fill="#FFF6BF"/>
+          <path d="M-67 12Q-64 31-51 43M-46 48-40 53" stroke="#FFEE91" stroke-width="3.1"/>
+          <path d="M58-31Q65-19 66-8" stroke="#FC9C35" stroke-width="2.8"/>
+          <ellipse cx="11" cy="6" rx="42" ry="40" fill="#BC5620" opacity=".76"/>
+          <path d="M-16 35Q19 57 47 22Q40 44 15 47Q-4 48-16 35Z" fill="#FFA12A"/>
+        </g>
+        <circle r="71" stroke="#733825" stroke-width="4.6"/>
+
+        <!-- Rounded graphite dust cap with a cut-glass crescent and a brass bounce. -->
+        <g transform="translate(4 1)">
+          <circle r="37.5" fill="url(#dome)" stroke="#48292B" stroke-width="4.4"/>
+          <path d="M-35 1A35 35 0 0 1 22-27C-3-34-18-21-24-5Q-28 5-31 4Z" fill="#79A5B5"/>
+          <path d="M-31 15C-4 35 32 15 30-18A35 35 0 0 1-31 15Z" fill="#111B2B"/>
+          <path d="M-31-9Q-23-32-1-31Q7-31 6-28C-8-25-16-19-22-7
+            Q-25-1-30-3Q-33-4-31-9Z" fill="#CBF5EE"/>
+          <path d="M-28-11Q-24-22-13-26" stroke="#FAFFF6" stroke-width="3.4"/>
+          <path d="M-31 3-30 8" stroke="#8DC6CC" stroke-width="3.9"/>
+          <path d="M-11 32Q13 38 29 16L32 10Q28 30 9 34Q-4 37-11 32Z" fill="#FFB648"/>
+          <path d="M16 28Q22 25 25 20" stroke="#FFDF7D" stroke-width="2.3"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Separate illuminated wave fronts, with a turquoise return on each inner edge. -->
+  <g id="waves">
+    <use xlink:href="#outer" fill="url(#pulse)"/>
+    <g transform="translate(19 14) scale(0.9)">
+      <path d="M18 96Q28 37 89 19Q57 33 41 60L28 92 25 111Q18 107 18 96Z" fill="#80FFF1"/>
+      <path d="M22 113Q31 117 34 103C42 68 65 42 101 33Q111 30 108 19
+        Q120 33 104 39C68 50 49 73 41 109Q36 125 22 113Z" fill="#069EB2"/>
+      <path d="M37 67Q51 37 86 25M93 23 98 22" stroke="#DDFFF6" stroke-width="4.5"/>
+      <path d="M30 82Q27 91 26 98" stroke="#B7FFF6" stroke-width="3.6"/>
+    </g>
+    <use xlink:href="#outer" stroke="#143343" stroke-width="5.5"/>
+    <use xlink:href="#inner" fill="url(#pulse)"/>
+    <g transform="translate(19 14) scale(0.9)">
+      <path d="M61 101Q70 104 75 94Q86 75 108 70Q116 67 114 58
+        Q124 71 111 76Q90 83 79 101Q71 115 61 101Z" fill="#08949A"/>
+      <path d="M65 89Q75 67 98 61" stroke="#AEFFF3" stroke-width="6.6"/>
+      <path d="M72 78Q80 68 94 63M101 61 105 60" stroke="#EDFFF2" stroke-width="3.5"/>
+    </g>
+    <use xlink:href="#inner" stroke="#143343" stroke-width="5.2"/>
+  </g>
+</svg>

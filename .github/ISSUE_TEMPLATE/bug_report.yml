@@ -1,0 +1,37 @@
+name: 问题反馈
+description: 音频接管、A/B 切换、授权、停服或界面问题
+title: "[Bug] "
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: 版本与设备环境
+      description: App 版本与签名类型（正式版 / Debug / 自编译）、手机型号、HyperOS / Android 版本、Stellar 或 Shizuku / Sui 版本及启动方式。
+    validations:
+      required: true
+  - type: textarea
+    id: audio_config
+    attributes:
+      label: 音频与接管配置
+      description: 接管模式（指定应用名单 / 全局补齐）、目标应用与版本、输出设备（内置扬声器 / 耳机 / 蓝牙），以及系统空间音频、MiSound、杜比音效开关状态。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤、预期与实际结果
+      description: 写清最短复现步骤、诊断卡状态（如 STANDBY / RELAYING / PAUSED_BY_GUARD / ERROR 与错误码）及 A/B 对比时的实际表现。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏诊断信息
+      description: 可附诊断卡截图，或脱敏后的 dumpsys audio / media.audio_flinger 路由片段。请勿上传设备序列号、账号信息、局域网地址或无线调试配对码。
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: 提交检查
+      options:
+        - label: 我已移除截图和日志中的敏感信息，并阅读了 README 中的兼容与限制说明。
+          required: true

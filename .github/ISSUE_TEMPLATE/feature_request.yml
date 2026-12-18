@@ -1,0 +1,18 @@
+name: 功能建议
+description: 描述使用场景与希望改进的音频接管或交互行为
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景与痛点
+      description: 具体机型/应用、当前行为以及受影响的使用场景。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 期望的行为
+      description: 描述你希望实现的效果或配置方式，也可说明目前的临时替代方案。
+    validations:
+      required: true
